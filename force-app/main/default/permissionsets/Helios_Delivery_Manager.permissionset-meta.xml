@@ -16,7 +16,7 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Crew_Capacity__c.External_Id_c__c</field>
+        <field>Crew_Capacity__c.External_Id__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
