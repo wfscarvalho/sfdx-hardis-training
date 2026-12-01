@@ -16,7 +16,6 @@
     <types>
         <members>Crew_Capacity__c.Crew_Type__c</members>
         <members>Crew_Capacity__c.External_Id__c</members>
-        <members>Crew_Capacity__c.External_Id_c__c</members>
         <members>Crew_Capacity__c.Panels_Per_Day__c</members>
         <members>Crew_Capacity__c.Roof_Type__c</members>
         <members>Installation__c.Account__c</members>
