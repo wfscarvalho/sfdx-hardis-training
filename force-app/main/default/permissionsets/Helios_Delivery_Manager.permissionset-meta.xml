@@ -16,6 +16,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>Crew_Capacity__c.External_Id__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>Crew_Capacity__c.Panels_Per_Day__c</field>
         <readable>true</readable>
     </fieldPermissions>
